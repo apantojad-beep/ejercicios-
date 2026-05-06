@@ -1,0 +1,10 @@
+
+    p1 = Planeta(nombre, cantidad_satelites, masa, volumen, diametro, distancia_sol,)
+
+    print("********************************")
+    p1.imprimir()
+    print(f"Densidad del planeta = {p1.calcular_densidad()}")
+    print(f"Es planeta exterior = {p1.es_planeta_exterior()}")
+    print("********************************")
+
+main()
